@@ -1,0 +1,21 @@
+[
+  {
+    "id": "7d40e2af-19ac-4947-acc2-dce671ee89a0",
+    "roomId": "r-101",
+    "roomName": "Sala Azul",
+    "userName": "Ana",
+    "attendees": 4,
+    "slot": "2025-08-28T10:00:00.000Z",
+    "createdAt": "2025-08-29T22:19:34.876Z"
+  },
+  {
+    "id": "4cc479ec-1e68-403f-b4e9-f2600066cc3f",
+    "roomId": "r-101",
+    "roomName": "Sala Azul",
+    "userName": "Ana",
+    "attendees": 4,
+    "slot": "2025-08-29T10:00:00.000Z",
+    "createdAt": "2025-08-29T22:35:04.064Z",
+    "canceledAt": "2025-08-29T23:00:21.025Z"
+  }
+]
